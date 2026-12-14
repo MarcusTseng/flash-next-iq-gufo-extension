@@ -26,8 +26,8 @@
 namespace gufo::models::flash_next_iq {
 namespace {
 
-namespace fn = ::gufo::ext::qwen::flash_next;
-namespace fnm = ::gufo::models::qwen38_flash_next;
+namespace fn = ::gufo::ext::qwen::qwen4exp;
+namespace fnm = ::gufo::models::qwen4exp;
 using core::GgmlType;
 using fn::Config;
 using fn::ModelWeights;
@@ -573,7 +573,7 @@ private:
 
 }  // namespace
 
-std::unique_ptr<gufo::ext::qwen::flash_next::WeightSource>
+std::unique_ptr<gufo::ext::qwen::qwen4exp::WeightSource>
 CreateIqWeightSource() {
   return std::make_unique<IqWeightSource>();
 }

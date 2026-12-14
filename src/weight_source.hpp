@@ -13,7 +13,7 @@ namespace gufo::models::flash_next_iq {
 /// keeps the GGUF default kernels. The IQ4_XS token embedding cannot carry
 /// `format_state` (embeddings are not a stage projection), so it is expanded
 /// to F32 in host memory at bind time.
-[[nodiscard]] std::unique_ptr<gufo::ext::qwen::flash_next::WeightSource>
+[[nodiscard]] std::unique_ptr<gufo::ext::qwen::qwen4exp::WeightSource>
 CreateIqWeightSource();
 
 }  // namespace gufo::models::flash_next_iq
