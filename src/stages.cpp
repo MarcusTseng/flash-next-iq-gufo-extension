@@ -20,7 +20,7 @@
 namespace gufo::models::flash_next_iq {
 namespace {
 
-namespace fn = ::gufo::ext::qwen::flash_next;
+namespace fn = ::gufo::ext::qwen::qwen4exp;
 namespace rk = rocm;
 
 using fn::Phase;
@@ -776,7 +776,7 @@ private:
 
 }  // namespace
 
-std::unique_ptr<gufo::ext::qwen::flash_next::Stages> CreateIqStages() {
+std::unique_ptr<gufo::ext::qwen::qwen4exp::Stages> CreateIqStages() {
   return std::make_unique<IqStages>();
 }
 

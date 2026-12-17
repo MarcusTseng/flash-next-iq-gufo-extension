@@ -12,7 +12,7 @@ namespace gufo::models::flash_next_iq {
 /// IQ-family routed experts and shared experts (vector paths at decode
 /// widths, compacted F16 WMMA tiles at prefill widths). Every tensor the
 /// Flash-Next runtime can run itself falls through to its defaults.
-[[nodiscard]] std::unique_ptr<gufo::ext::qwen::flash_next::Stages>
+[[nodiscard]] std::unique_ptr<gufo::ext::qwen::qwen4exp::Stages>
 CreateIqStages();
 
 }  // namespace gufo::models::flash_next_iq
