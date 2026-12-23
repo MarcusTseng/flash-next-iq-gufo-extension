@@ -32,7 +32,7 @@ concurrency:
   cancel-in-progress: true
 
 env:
-  IMAGE: ghcr.io/storm1er/flash-next-iq-gufo-extension
+  IMAGE: ghcr.io/marcustseng/flash-next-iq-gufo-extension
   # The stock runtime of the Gufo release in .upstream-rev.
   RUNTIME_IMAGE: ghcr.io/gufo-org/toolboxes/gufo-runtime:0.43.0
 
